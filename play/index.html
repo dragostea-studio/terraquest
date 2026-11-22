@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' ipc: http://ipc.localhost; object-src 'none'; base-uri 'none'; form-action 'none'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#eef3f1" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0c1d2b" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="referrer" content="no-referrer" />
+    <title>TerraQuest</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta name="description" content="TerraQuest — jocuri de geografie, hărți și lecții, în română și engleză." />
+    <!-- Dragostea Studio start-up logo. Styled here, not in the bundle, so it paints at once while the app loads.
+         The CSS hides it on its own after the animation; src/app/splash.ts only adds skipping and removes it. -->
+    <style>#studio-splash{z-index:2147483000;cursor:pointer;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;background:#000;justify-content:center;align-items:center;gap:clamp(16px,4vmin,32px);animation:.35s ease-in 2.2s forwards ds-out;display:flex;position:fixed;inset:0}#studio-splash.is-skipped{animation:.2s ease-in forwards ds-out}#studio-splash.is-held{animation:none!important}#studio-splash .ds-medal{flex:none;width:clamp(96px,20vmin,150px);height:auto;animation:.6s ease-out .75s both ds-in}#studio-splash .ds-name{color:#fff;letter-spacing:.03em;text-transform:uppercase;white-space:nowrap;margin:0;font:700 clamp(28px,6.5vmin,54px)/1 Georgia,Times New Roman,serif;position:relative}#studio-splash .ds-name small{color:#ff9aa8;letter-spacing:.55em;margin-top:.45em;font:700 .42em/1 Bahnschrift,Segoe UI,Roboto,sans-serif;animation:.4s .95s both ds-fade;display:block}#studio-splash .ds-l{animation:.45s cubic-bezier(.2,.9,.3,1) both ds-side;display:inline-block}#studio-splash .ds-l:first-child{animation-delay:.1s}#studio-splash .ds-l:nth-child(2){animation-delay:.16s}#studio-splash .ds-l:nth-child(3){animation-delay:.22s}#studio-splash .ds-l:nth-child(4){animation-delay:.28s}#studio-splash .ds-l:nth-child(5){animation-delay:.34s}#studio-splash .ds-l:nth-child(6){animation-delay:.4s}#studio-splash .ds-l:nth-child(7){animation-delay:.46s}#studio-splash .ds-l:nth-child(8){animation-delay:.52s}#studio-splash .ds-l:nth-child(9){animation-delay:.58s}#studio-splash .ds-shine{animation:.8s ease-in-out 1.15s both ds-sweep;transform:translate(-140px)rotate(20deg)}#studio-splash .ds-wshine{mix-blend-mode:overlay;pointer-events:none;background:linear-gradient(100deg,#0000 40%,#ffffffbf 50%,#0000 60%) 100% 0/300% 100%;animation:.8s ease-in-out 1.3s both ds-wsweep;position:absolute;inset:-6px -20px}#studio-splash .ds-heart{transform-box:fill-box;transform-origin:50%;animation:.45s ease-in-out 1.7s both ds-beat}@media (max-aspect-ratio:4/5){#studio-splash{flex-direction:column}#studio-splash .ds-name{text-align:center}}:root[data-motion=reduce] #studio-splash:not(.is-skipped){animation:.3s ease-in 1s forwards ds-out}:root[data-motion=reduce] #studio-splash :is(.ds-medal,small,.ds-l,.ds-shine,.ds-wshine,.ds-heart){animation:none}@media (prefers-reduced-motion:reduce){:root:not([data-motion=full]) #studio-splash:not(.is-skipped){animation:.3s ease-in 1s forwards ds-out}:root:not([data-motion=full]) #studio-splash :is(.ds-medal,small,.ds-l,.ds-shine,.ds-wshine,.ds-heart){animation:none}}@keyframes ds-side{0%{opacity:0;transform:translate(-60px)}to{opacity:1;transform:none}}@keyframes ds-in{0%{opacity:0;filter:blur(8px);transform:scale(1.08)}to{opacity:1;filter:none;transform:none}}@keyframes ds-fade{0%{opacity:0}to{opacity:1}}@keyframes ds-sweep{0%{transform:translate(-140px)rotate(20deg)}to{transform:translate(140px)rotate(20deg)}}@keyframes ds-wsweep{0%{background-position:100% 0}to{background-position:0 0}}@keyframes ds-beat{0%,to{transform:scale(1)}40%{transform:scale(1.6)}70%{transform:scale(.9)}}@keyframes ds-out{to{opacity:0;visibility:hidden;pointer-events:none}}</style>
+    <script type="module" crossorigin src="./assets/index-Csz1dARx.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-DclECHGd.js">
+    <link rel="modulepreload" crossorigin href="./assets/plural-Lfg_yevg.js">
+    <link rel="modulepreload" crossorigin href="./assets/i18n-BOXWOZW-.js">
+    <link rel="modulepreload" crossorigin href="./assets/rng-D3eWSKtA.js">
+    <link rel="modulepreload" crossorigin href="./assets/continents-DNUvyoNH.js">
+    <link rel="modulepreload" crossorigin href="./assets/quiz-L9UZXjUp.js">
+    <link rel="modulepreload" crossorigin href="./assets/dist-CMedSjkm.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-Cc6pcFct.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <div id="studio-splash" role="img" aria-label="Dragostea Studio">
+      <svg class="ds-medal" viewBox="0 0 120 120" aria-hidden="true">
+        <defs>
+          <linearGradient id="ds-gal" x1="0" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#c6a2ff" /><stop offset=".55" stop-color="#9b6bff" /><stop offset="1" stop-color="#ff5c9a" /></linearGradient>
+          <linearGradient id="ds-shg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0" /><stop offset=".5" stop-color="#fff" stop-opacity=".55" /><stop offset="1" stop-color="#fff" stop-opacity="0" /></linearGradient>
+          <clipPath id="ds-clip"><circle cx="60" cy="60" r="57" /></clipPath>
+        </defs>
+        <circle cx="60" cy="60" r="57" fill="url(#ds-gal)" />
+        <g clip-path="url(#ds-clip)"><rect class="ds-shine" x="30" y="-40" width="40" height="200" fill="url(#ds-shg)" /></g>
+        <g transform="translate(24 22) scale(.7)">
+          <path fill="#000" transform="translate(-6 0) scale(.92)" d="M22 96 C16 76 18 52 32 38 C38 32 44 29 50 28 L44 6 L60 24 L68 4 L74 27 C86 30 98 36 106 44 C112 50 114 58 110 64 C106 70 98 70 90 70 L76 70 C74 80 68 90 58 96 Z M24 60 L12 58 L22 50 Z M22 76 L10 76 L20 68 Z M24 90 L13 93 L21 84 Z" />
+          <g transform="translate(66 66) scale(.3)"><path class="ds-heart" fill="#000" d="M50 88 C22 68 8 54 8 36 C8 22 18 12 31 12 C40 12 46 17 50 24 C54 17 60 12 69 12 C82 12 92 22 92 36 C92 54 78 68 50 88 Z" /></g>
+        </g>
+      </svg>
+      <p class="ds-name" aria-hidden="true"><span class="ds-l">D</span><span class="ds-l">r</span><span class="ds-l">a</span><span class="ds-l">g</span><span class="ds-l">o</span><span class="ds-l">s</span><span class="ds-l">t</span><span class="ds-l">e</span><span class="ds-l">a</span><small>Studio</small><span class="ds-wshine"></span></p>
+    </div>
+    <noscript>TerraQuest are nevoie de JavaScript. / TerraQuest needs JavaScript.</noscript>
+  </body>
+</html>

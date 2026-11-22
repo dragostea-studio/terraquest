@@ -1,0 +1,1 @@
+var e={};function t(t,n,r){let i=(e[t]??=new Intl.PluralRules(t)).select(n);return i===`zero`?r.zero??r.other:i===`one`?r.one:i===`two`?r.two??r.other:i===`few`?r.few??r.other:i===`many`?r.many??r.other:r.other}export{t};

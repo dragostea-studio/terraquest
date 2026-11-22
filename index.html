@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#eef3f1" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0c1d2b" media="(prefers-color-scheme: dark)" />
+  <title>TerraQuest · Jocuri de geografie / Geography games</title>
+  <meta name="description" content="TerraQuest: jocuri de geografie, hărți și lecții pentru toată familia. Joacă gratuit în browser sau descarcă pentru Windows. Geography games, maps and lessons: play free in the browser or download for Windows." />
+  <meta property="og:title" content="TerraQuest: Geografie / Geography" />
+  <meta property="og:description" content="Jocuri de geografie, hărți și lecții · Geography games, maps and lessons" />
+  <meta property="og:image" content="img/share.jpg" />
+  <link rel="icon" type="image/png" href="img/icon.png" />
+  <link rel="stylesheet" href="site.css" />
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="studio" href="./" aria-label="Dragostea Studio">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <defs><linearGradient id="g" x1="0" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#c6a2ff" /><stop offset=".55" stop-color="#9b6bff" /><stop offset="1" stop-color="#ff5c9a" /></linearGradient></defs>
+        <circle cx="60" cy="60" r="57" fill="url(#g)" />
+        <g transform="translate(24 22) scale(.7)">
+          <path fill="#000" transform="translate(-6 0) scale(.92)" d="M22 96 C16 76 18 52 32 38 C38 32 44 29 50 28 L44 6 L60 24 L68 4 L74 27 C86 30 98 36 106 44 C112 50 114 58 110 64 C106 70 98 70 90 70 L76 70 C74 80 68 90 58 96 Z M24 60 L12 58 L22 50 Z M22 76 L10 76 L20 68 Z M24 90 L13 93 L21 84 Z" />
+          <g transform="translate(66 66) scale(.3)"><path fill="#000" d="M50 88 C22 68 8 54 8 36 C8 22 18 12 31 12 C40 12 46 17 50 24 C54 17 60 12 69 12 C82 12 92 22 92 36 C92 54 78 68 50 88 Z" /></g>
+        </g>
+      </svg>
+      <span>Dragostea Studio</span>
+    </a>
+    <div class="langs" role="group" aria-label="Limba / Language">
+      <button type="button" data-lang="ro" aria-pressed="true">RO</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <img class="app-icon" src="img/icon.png" width="96" height="96" alt="" />
+        <h1><span class="ro">TerraQuest: Geografie</span><span class="en">TerraQuest: Geography</span></h1>
+        <p class="lead">
+          <span class="ro">Jocuri de geografie, hărți și lecții pentru toată familia. Învață țările, capitalele, steagurile, râurile și munții jucându-te, pe un glob pe care îl rotești.</span>
+          <span class="en">Geography games, maps and lessons for the whole family. Learn countries, capitals, flags, rivers and mountains by playing, on a globe you can turn.</span>
+        </p>
+        <div class="actions">
+          <a class="btn primary" id="play" href="play/">
+            <span class="ro">Joacă online</span><span class="en">Play online</span>
+          </a>
+          <a class="btn" id="download" href="#windows">
+            <span class="ro">Descarcă pentru Windows</span><span class="en">Download for Windows</span>
+          </a>
+        </div>
+        <p class="small">
+          <span class="ro">Gratuit · fără cont · fără reclame · nu colectează date</span>
+          <span class="en">Free · no account · no ads · collects no data</span>
+        </p>
+      </div>
+      <div class="shots" aria-label="Capturi din joc / Screenshots">
+        <img class="ro" src="img/ro/shot-1.webp" width="480" height="960" alt="Ecranul principal" loading="lazy" />
+        <img class="ro" src="img/ro/shot-2.webp" width="480" height="960" alt="Ghicește țara pe glob" loading="lazy" />
+        <img class="ro" src="img/ro/shot-3.webp" width="480" height="960" alt="Leagă țările" loading="lazy" />
+        <img class="ro" src="img/ro/shot-4.webp" width="480" height="960" alt="România pe hartă" loading="lazy" />
+        <img class="en" src="img/en/shot-1.webp" width="480" height="960" alt="Home screen" loading="lazy" />
+        <img class="en" src="img/en/shot-2.webp" width="480" height="960" alt="Guess the country on the globe" loading="lazy" />
+        <img class="en" src="img/en/shot-3.webp" width="480" height="960" alt="Connect countries" loading="lazy" />
+        <img class="en" src="img/en/shot-4.webp" width="480" height="960" alt="Romania on the map" loading="lazy" />
+      </div>
+    </section>
+
+    <section class="features">
+      <h2><span class="ro">Ce găsești în joc</span><span class="en">What's inside</span></h2>
+      <ul>
+        <li><b><span class="ro">16 jocuri</span><span class="en">16 games</span></b>
+          <span class="ro">Steaguri, capitale, ghicește țara pe glob, leagă țările, vecinii, desenează țara, mărimea reală și altele.</span>
+          <span class="en">Flags, capitals, guess the country on the globe, connect countries, neighbours, draw the country, true size and more.</span></li>
+        <li><b><span class="ro">Atlas cu 249 de țări</span><span class="en">An atlas of 249 countries</span></b>
+          <span class="ro">Steag, capitală, suprafață, populație, vecini și exerciții pentru fiecare țară.</span>
+          <span class="en">Flag, capital, area, population, neighbours and exercises for every country.</span></li>
+        <li><b><span class="ro">47 de lecții scurte</span><span class="en">47 short lessons</span></b>
+          <span class="ro">Pe regiuni, cu repetare: greșelile revin până le știi.</span>
+          <span class="en">By region, with review: your mistakes come back until you know them.</span></li>
+        <li><b><span class="ro">Expediția zilei</span><span class="en">The daily expedition</span></b>
+          <span class="ro">Zece întrebări noi în fiecare zi, serie de zile, pașaport cu ștampile și coduri de provocare pentru prieteni sau clasă.</span>
+          <span class="en">Ten new questions every day, a day streak, a passport with stamps and challenge codes for friends or a class.</span></li>
+        <li><b><span class="ro">România și BAC</span><span class="en">Romania</span></b>
+          <span class="ro">Județe, râuri, munți și relief pe hartă, plus pregătire pentru BAC la geografie.</span>
+          <span class="en">Counties, rivers, mountains and landforms on the map.</span></li>
+        <li><b><span class="ro">25 de limbi</span><span class="en">25 languages</span></b>
+          <span class="ro">Română, engleză, franceză, germană, spaniolă și încă 20.</span>
+          <span class="en">English, Romanian, French, German, Spanish and 20 more.</span></li>
+      </ul>
+    </section>
+
+    <section class="platforms">
+      <article id="windows">
+        <h2><span class="ro">Pe Windows</span><span class="en">On Windows</span></h2>
+        <p>
+          <span class="ro">Pentru Windows 10 și 11 (64 de biți), aproximativ 100 MB. După instalare, jocul merge și fără internet.</span>
+          <span class="en">For Windows 10 and 11 (64-bit), about 100 MB. Once installed, the game works offline.</span>
+        </p>
+        <a class="btn primary" id="download-2" href="#windows">
+          <span class="ro">Descarcă instalatorul</span><span class="en">Download the installer</span>
+        </a>
+        <p class="note" id="dl-missing" hidden>
+          <span class="ro">Descărcarea apare aici după ce site-ul e publicat pe GitHub.</span>
+          <span class="en">The download appears here once the site is published on GitHub.</span>
+        </p>
+        <details>
+          <summary><span class="ro">Windows spune „Windows a protejat computerul”?</span><span class="en">Windows says “Windows protected your PC”?</span></summary>
+          <p>
+            <span class="ro">E normal pentru jocurile mici, încă nesemnate digital. Apasă <b>Mai multe informații</b>, apoi <b>Rulează oricum</b>. Jocul nu are reclame, nu cere cont și nu trimite date nicăieri.</span>
+            <span class="en">This is normal for small games that are not digitally signed yet. Click <b>More info</b>, then <b>Run anyway</b>. The game has no ads, needs no account and sends no data anywhere.</span>
+          </p>
+        </details>
+      </article>
+      <article>
+        <h2><span class="ro">În browser</span><span class="en">In the browser</span></h2>
+        <p>
+          <span class="ro">Merge pe orice calculator, tabletă sau telefon, fără instalare. Progresul se salvează doar în browserul tău, pe acel dispozitiv.</span>
+          <span class="en">Works on any computer, tablet or phone, with nothing to install. Progress is saved only in your browser, on that device.</span>
+        </p>
+        <a class="btn" href="play/"><span class="ro">Deschide jocul</span><span class="en">Open the game</span></a>
+      </article>
+      <article>
+        <h2><span class="ro">Pe telefon</span><span class="en">On phones</span></h2>
+        <p>
+          <span class="ro">Aplicația pentru Android vine în curând pe Google Play. Până atunci, poți juca în browserul telefonului.</span>
+          <span class="en">The Android app is coming soon to Google Play. Until then, you can play in your phone's browser.</span>
+        </p>
+        <span class="btn soon" aria-disabled="true"><span class="ro">Google Play · în curând</span><span class="en">Google Play · coming soon</span></span>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      <a href="play/privacy.html"><span class="ro">Politica de confidențialitate</span><span class="en">Privacy policy</span></a>
+      · <a href="mailto:dragosteastudio@gmail.com"><span class="ro">Contact</span><span class="en">Contact</span></a>
+    </p>
+    <p class="small">
+      <span class="ro">© 2026 Dragostea Studio. Date deschise: Natural Earth, Banca Mondială, GeoNames, Wikimedia Commons și altele (lista completă în joc).</span>
+      <span class="en">© 2026 Dragostea Studio. Open data: Natural Earth, the World Bank, GeoNames, Wikimedia Commons and others (full list in the game).</span>
+    </p>
+  </footer>
+</body>
+</html>

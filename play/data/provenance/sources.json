@@ -1,0 +1,87 @@
+{
+  "title": "TerraQuest worldwide geography database",
+  "source": "https://github.com/mledoze/countries",
+  "license": "ODbL 1.0",
+  "licenseFile": "/data/ODbL.txt",
+  "data": "/data/world.json",
+  "map": "/maps/world.geojson",
+  "modifications": "197 entries: 193 UN members, 2 observers, Kosovo and Taiwan. UNK normalized to XKX. Localized capitals, annotated exceptions, Kaliningrad borders with Poland and Lithuania included; Spain–Morocco link excluded, Sri Lanka–India false land link removed. Natural Earth simplified polygons supplemented with world-countries geometry for missing states. French Guiana geometry is displayed separately under GUF; its duplicate polygon is removed from FRA, which displays European France including Corsica. This is a display convention, not a sovereignty claim.",
+  "checked": "2026-09-20",
+  "additionalSources": [
+    "https://www.naturalearthdata.com/about/terms-of-use/",
+    "https://www.un.org/en/node/123012",
+    "https://www.kotte.mc.gov.lk/index.php?Itemid=175&id=25&lang=en&option=com_content&view=article",
+    "https://www.gov.za/south-africa-glance",
+    "https://www.guineaecuatorialpress.com/noticias/el_presidente_de_la_republica_proclama_la_ciudad_de_la_paz_como_capital_de_la_republica_de_guinea_ecuatorial_con_la_firma_de_un_decreto_ley",
+    "https://www.ikn.go.id/en/tentang",
+    "https://2021-2025.state.gov/independent-states-in-the-world/",
+    "https://data.un.org/en/iso/ps.html",
+    "https://www.insee.fr/fr/metadonnees/definition/c2031"
+  ],
+  "explorationData": "/data/catalog.json",
+  "explorationCoverage": "249 countries and territories, excluding Antarctica; 197 state entries retained for games. Greenland is an autonomous territory within the Kingdom of Denmark. Somaliland polygons open Somalia, with an explicit status note.",
+  "population": {
+    "provider": "World Bank, World Development Indicators",
+    "indicator": "SP.POP.TOTL",
+    "method": "Latest non-empty observation per economy; year retained individually; missing values remain null.",
+    "api": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&per_page=400&mrnev=1&source=2",
+    "snapshot": "/data/population-worldbank.json",
+    "retrieved": "2026-09-20"
+  },
+  "pinCapitals": {
+    "providers": [
+      "GeoNames (5 curated city points)",
+      "Natural Earth (matched city points)"
+    ],
+    "data": "/data/pin-capitals.json",
+    "checked": "2026-09-20",
+    "notes": "183 matched capital locations, five per game, avoiding the preceding expedition. Unmatched or ambiguous capitals omitted rather than substituting country centroids."
+  },
+  "waters": {
+    "checked": "2026-09-20",
+    "data": "/data/waters.json",
+    "notes": "Original bilingual educational summaries and questions; 5 oceans, 4 seas, 4 rivers. Source URL per entry. Primary sources: NOAA, NASA, ICPDR, ICPR and Port of London Authority."
+  },
+  "mountains": {
+    "checked": "2026-09-20",
+    "data": "/data/mountains.json",
+    "notes": "Six original bilingual questions with individual UNESCO/NPS sources."
+  },
+  "expandedGeography": {
+    "manifest": "/data/expanded-geography-sources.json",
+    "atlas": "/data/water-atlas.json",
+    "capitals": "/data/pin-capitals.json",
+    "waterEntries": 2085,
+    "capitalEntries": 183
+  },
+  "kaliningradBorderSources": [
+    "https://www.gov.pl/web/mswia-en/installation-of-the-electronic-barrier-on-the-polish-russian-border-has-started",
+    "https://vsat.lrv.lt/en/about-service/tasks-functions/the-outline-of-the-state-border/"
+  ],
+  "landmarks": {
+    "data": "/data/landmarks.json",
+    "coverage": "Six country questions with local photographs, written clues and original explanations based on UNESCO entries.",
+    "sources": [
+      "https://whc.unesco.org/en/list/252/",
+      "https://whc.unesco.org/en/list/326/",
+      "https://whc.unesco.org/en/list/274/",
+      "https://whc.unesco.org/en/list/438/",
+      "https://whc.unesco.org/en/list/166/",
+      "https://whc.unesco.org/en/list/592/"
+    ],
+    "media": "/images/landmarks/credits.json"
+  },
+  "subdivisions": {
+    "coverage": "Romania: 41 counties and Bucharest separately; county seats only.",
+    "source": "https://legislatie.just.ro/Public/DetaliiDocument/194890",
+    "data": "/data/romania-counties.json",
+    "checked": "2026-09-21"
+  },
+  "globeWaters": {
+    "data": "/data/globe-waters.json",
+    "source": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/",
+    "license": "Public domain",
+    "coverage": "136 named rivers/river systems (380 line segments, Natural Earth scalerank <= 4; lake centerlines excluded); 78 ocean/sea label positions representing five oceans and 71 seas. Label positions are approximate, not boundaries.",
+    "builder": "scripts/build-globe-waters.mjs"
+  }
+}

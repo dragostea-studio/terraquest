@@ -1,0 +1,1 @@
+var e=[`Europe`,`Asia`,`Africa`,`NorthAmerica`,`SouthAmerica`,`Oceania`],t=[`World`,...e],n=new Set([`ARG`,`BOL`,`BRA`,`CHL`,`COL`,`ECU`,`GUY`,`PRY`,`PER`,`SUR`,`URY`,`VEN`,`GUF`,`FLK`,`SGS`]);function r(e){return e.region===`Americas`?n.has(e.id)?`SouthAmerica`:`NorthAmerica`:e.region}function i(e,t){return t===`World`||r(e)===t}export{t as i,e as n,i as r,r as t};

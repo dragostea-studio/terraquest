@@ -1,0 +1,42 @@
+{
+  "retrieved": "2026-09-20",
+  "provider": "Natural Earth",
+  "license": "Public domain",
+  "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+  "files": [
+    {
+      "file": "ne_10m_geography_marine_polys.geojson",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_geography_marine_polys.geojson",
+      "sha256": "53f865e8ffa966cdd402145c82c5cd14ee7ce974cd0eb9a3f59f03a4cfd2d66c"
+    },
+    {
+      "file": "ne_10m_lakes.geojson",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_lakes.geojson",
+      "sha256": "2d036f53dedec578001c5c30c2959ee7d4eebc1306900fa4367c49929ec8f2d9"
+    },
+    {
+      "file": "ne_10m_populated_places_simple.geojson",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_populated_places_simple.geojson",
+      "sha256": "fd3fa867a320cbd5c5b6bb5bc550afeec2939fb2cef688e508007282a55ac42f"
+    },
+    {
+      "file": "ne_10m_rivers_lake_centerlines.geojson",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_rivers_lake_centerlines.geojson",
+      "sha256": "bb854a900ecbd3b408df46d5e16e3e0f974ba55993f9d8b5c26e855273c0905a"
+    }
+  ],
+  "waterCounts": {
+    "river": 1065,
+    "lake": 728,
+    "ocean": 5,
+    "sea": 71,
+    "marine": 43,
+    "bay": 60,
+    "gulf": 61,
+    "strait": 36,
+    "channel": 16
+  },
+  "waterEntries": 2085,
+  "capitalEntries": 183,
+  "coverage": "Named entries in the imported 1:10m layers; not an exhaustive inventory of every water body. Unnamed features excluded. Same identifier or same name within a category grouped. Marine polygons are label areas; displayed points are approximate centroids. Source-language names retained where Romanian is unavailable."
+}
