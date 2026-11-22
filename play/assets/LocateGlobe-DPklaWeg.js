@@ -1,1 +1,0 @@
-import{t as e}from"./WorldMap-C2-wAxvs.js";/* empty css              */import{g as t}from"./i18n-BOXWOZW-.js";var n=t();function r({countryId:t,label:r}){return(0,n.jsx)(e,{focus:{ids:[t]},focusKey:t,mark:e=>e===t?`is-target`:void 0,label:r,width:400,height:400,className:`region-map locate-globe`,frame:{inset:.3,maxStart:3.5}})}export{r as t};
