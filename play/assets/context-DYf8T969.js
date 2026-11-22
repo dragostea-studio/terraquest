@@ -1,1 +1,0 @@
-import{a as e,o as t,r as n,s as r,v as i}from"./data-BitjNZSV.js";var a=e=>new Map(e.map(e=>[e.id,e])),o=null;function s(){return o??=Promise.all([n(),t(),r(),i(),e()]).then(([e,t,n,r,i])=>({countries:e,landmarks:a(t),mountains:a(n),waterEntries:a(r.entries),waterQuestions:a(r.questions),photos:i})).catch(e=>{throw o=null,e})}export{s as t};
