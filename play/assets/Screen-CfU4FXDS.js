@@ -1,0 +1,1 @@
+import{t as e}from"./QuizScreen-DJB47K6E.js";import{s as t}from"./quizDefinitions-0grf00YO.js";import{g as n}from"./i18n-B7KhCxlE.js";var r=n();function i(){return(0,r.jsx)(e,{definition:t})}export{i as default};

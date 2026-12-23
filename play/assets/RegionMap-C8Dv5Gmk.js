@@ -1,0 +1,1 @@
+import{t as e}from"./WorldMap-CJ15GvVN.js";import{g as t}from"./i18n-B7KhCxlE.js";var n=t();function r({fit:t,look:r,mark:i,label:a,zoom:o=1}){return(0,n.jsx)(e,{focus:{ids:t},focusKey:t.join(`,`),look:r,mark:i,label:a,frame:{zoom:o}})}export{r as t};
